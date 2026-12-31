@@ -8,7 +8,6 @@ for i in range(n):
     marks.append(mark)
     total = sum(marks)
     percentage = (total/(n*100))*100
-    
     if percentage >= 90:
         grade = "A+"
     elif  percentage <90 and percentage >= 80:
@@ -21,7 +20,7 @@ for i in range(n):
         grade = "D"
     else:
         grade = "F"
-
+print("-----RESULT-----")
 print(f"total marks :- {total}")
 print(f"percentage :- {percentage:.2f}%")
 print(f"grade :- {grade}")
