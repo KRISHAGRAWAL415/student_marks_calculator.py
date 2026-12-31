@@ -50,6 +50,7 @@ enter the marks of subject 2 :- 85
 enter the name of subject 3 :- Physics
 enter the marks of subject 3 :- 75
 
+-----RESULT-----
 total marks :- 255
 percentage :- 85.00%
 grade :- A
